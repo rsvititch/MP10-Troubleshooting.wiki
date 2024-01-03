@@ -19,7 +19,7 @@
 
 `sudo docker stats --no-stream $(sudo docker ps -q )`
 
-SIEM сервер: часть сервисов сделано как контейнеры, часть как сервисы linux
+SIEM сервер: часть сервисов сделано как контейнеры, часть как стандартные демоны linux
 Список и статус сервисов SIEM:
 
 `systemctl list-units --type=service --all siemserver\*`
