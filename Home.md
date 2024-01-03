@@ -11,6 +11,10 @@
 
 `sudo docker ps -a --format "{{.Status}}\t{{.Names}}" -f name=\\.kb`
 
+Статус всех контейнеров, относящихся к mc:
+
+`sudo docker ps -a --format "{{.Status}}\t{{.Names}}" -f name=\\.managementandconfiguration`
+
 Сведения о загруженности контейнеров:
 
 `sudo docker stats --no-stream $(sudo docker ps -q )`
