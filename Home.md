@@ -11,3 +11,8 @@
 
 `sudo docker stats --no-stream $(sudo docker ps -q )`
 
+Список и статус сервисов SIEM:
+
+`systemctl list-units --type=service --all siemserver\*`
+
+
