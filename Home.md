@@ -7,3 +7,7 @@
 
 `sudo docker ps -a --format "{{.Status}}\t{{.Names}}" -f name=\\.core`
 
+Сведения о загруженности контейнеров:
+
+`sudo docker stats --no-stream $(sudo docker ps -q )`
+
