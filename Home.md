@@ -24,7 +24,7 @@ SIEM сервер: часть сервисов сделано как конте�
 
 `systemctl list-units --type=service --all siemserver\*`
 
-Список контейнеров:
+Список контейнеров SIEM server:
 
 `sudo docker ps -a --format "{{.Status}}\t{{.Names}}" -f name=\\.siemserver`
 
