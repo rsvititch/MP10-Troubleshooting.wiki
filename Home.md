@@ -28,3 +28,7 @@ SIEM сервер: часть сервисов сделано как конте�
 
 `sudo docker ps -a --format "{{.Status}}\t{{.Names}}" -f name=\\.siemserver`
 
+Статус Elastic:
+`systemctl status elastic*.service`
+
+`curl 127.0.0.1:9200/_cluster/health?pretty`
